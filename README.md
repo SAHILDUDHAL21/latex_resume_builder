@@ -123,6 +123,14 @@ VITE_PDF_COMPILER=wasm
 
 Restart the Vite dev server (or rebuild) after changing `.env` values.
 
+## Deploying to Vercel
+
+Vercel serverless functions cannot bundle a full TeX Live install, so this repo includes a serverless proxy at `api/compile.js` (configured via `vercel.json`) that serves `POST /api/compile` on Vercel automatically:
+
+- **Default:** Proxies server-to-server (avoiding CORS) to [LaTeX-on-HTTP](https://github.com/YtoTech/latex-on-http) (`https://latex.ytotech.com/builds/sync`) running `pdflatex`.
+- **Custom compiler (optional):** Set the `LATEX_API_URL` environment variable in Vercel Project Settings to point to your own self-hosted LaTeX-on-HTTP instance.
+- **Local development:** `npm run dev` continues to use your fast native local `pdflatex` via Vite's built-in `/api/compile` middleware.
+
 ## Testing
 
 ```bash

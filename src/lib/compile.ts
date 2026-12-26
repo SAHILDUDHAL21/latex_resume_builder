@@ -63,6 +63,25 @@ async function compileViaBackend(
       signal,
     });
 
+    
+    const contentType = response.headers.get('content-type') ?? '';
+    if (!contentType.includes('application/json')) {
+      const text = (await response.text()).trim();
+      const preview = text ? text.slice(0, 140) : `HTTP ${response.status} ${response.statusText}`;
+      return {
+        ok: false,
+        errors: [
+          {
+            line: null,
+            message: `LaTeX compiler endpoint (${endpoint}) returned a non-JSON response (${response.status}): ${preview}`,
+          },
+        ],
+        log: text,
+        compiler: 'backend',
+        durationMs: Math.round(performance.now() - startedAt),
+      };
+    }
+
     const data = (await response.json()) as BackendCompileResponse;
     const durationMs = data.durationMs ?? Math.round(performance.now() - startedAt);
     const log = data.log ?? '';
