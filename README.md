@@ -138,4 +138,9 @@ The test suite in `src/lib/latex.test.ts` covers:
 - Comment-only placeholders for empty sections (no `\section*` rendered in PDF)
 - Repeating blocks, exact ATS section headings, and `\vspace` spacing
 - LaTeX log error extraction with line numbers
-# latex_resume_builder
+
+## SEO & Sitemap Maintenance
+
+- Metadata, canonical URL, Open Graph/Twitter cards, `WebApplication` JSON-LD, and `FAQPage` JSON-LD live in [index.html](index.html).
+- Crawler files live in `public/robots.txt`, `public/sitemap.xml`, `public/og-image.png` (1200×630), and `public/favicon.svg`.
+- **When you update the site:** edit the `<lastmod>` date (format `YYYY-MM-DD`) inside `public/sitemap.xml` before deploying so search engines know to re-crawl the latest version.

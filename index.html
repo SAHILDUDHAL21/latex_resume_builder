@@ -2,9 +2,115 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ATS LaTeX Resume Builder</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>ResumeTeX Studio | Free ATS-Friendly LaTeX Resume Builder</title>
+    <meta
+      name="description"
+      content="Build an ATS-friendly LaTeX resume from a simple form. Live PDF preview, LaTeX editor, and PDF or .tex export. Free online tool."
+    />
+    <meta
+      name="keywords"
+      content="LaTeX resume builder, ATS friendly resume, LaTeX CV generator, free resume maker, online LaTeX editor"
+    />
+    <meta name="author" content="Sahil Dudhal" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://resumetexstudio.vercel.app/" />
+
+    <!-- Open Graph (LinkedIn, WhatsApp, Facebook previews) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ResumeTeX Studio" />
+    <meta
+      property="og:title"
+      content="ResumeTeX Studio | Free ATS-Friendly LaTeX Resume Builder"
+    />
+    <meta
+      property="og:description"
+      content="Create an ATS-friendly LaTeX resume with a live preview and one-click PDF or .tex export."
+    />
+    <meta property="og:url" content="https://resumetexstudio.vercel.app/" />
+    <meta property="og:image" content="https://resumetexstudio.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ResumeTeX Studio — Free ATS-friendly LaTeX resume builder with live PDF preview"
+    />
+
+    <!-- Twitter / X card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="ResumeTeX Studio | Free ATS-Friendly LaTeX Resume Builder"
+    />
+    <meta
+      name="twitter:description"
+      content="Create an ATS-friendly LaTeX resume with a live preview and one-click PDF or .tex export."
+    />
+    <meta name="twitter:image" content="https://resumetexstudio.vercel.app/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="ResumeTeX Studio — Free ATS-friendly LaTeX resume builder with live PDF preview"
+    />
+
+    <!-- Structured data: WebApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ResumeTeX Studio",
+        "url": "https://resumetexstudio.vercel.app/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires a modern web browser with JavaScript",
+        "description": "Free online builder that creates ATS-friendly LaTeX resumes from a form, with a live PDF preview and PDF or .tex export.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Sahil Dudhal" }
+      }
+    </script>
+
+    <!-- Structured data: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need to know LaTeX?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Fill in the guided form and ResumeTeX Studio generates clean, properly escaped LaTeX automatically using an ATS-friendly single-column template."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I edit the LaTeX myself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The built-in online LaTeX editor supports syntax highlighting, line-numbered error diagnostics, and updates the live PDF preview automatically after you edit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is ResumeTeX Studio free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ResumeTeX Studio is completely free to use with no account required, and your progress saves automatically in your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What formats can I export?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can export both the compiled, print-ready A4 PDF and the editable .tex source file with one click."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
